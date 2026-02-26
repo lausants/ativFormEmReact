@@ -1,0 +1,24 @@
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.primary {
+  background: #bdbdbd;
+  color: white;
+}
+
+.secondary {
+  background: linear-gradient(90deg, #6a5af9, #4b4bdb);
+  color: white;
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
